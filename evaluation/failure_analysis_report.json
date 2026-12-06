@@ -1,0 +1,16 @@
+{
+    "model_name": "gemini-3.5-flash-lite",
+    "total_questions": 100,
+    "successful_predictions": 100,
+    "api_failures": 0,
+    "correct_predictions": 52,
+    "incorrect_predictions": 48,
+    "accuracy_percent": 52.0,
+    "category_failures": {
+        "attribute": 8,
+        "comparison": 14,
+        "counting": 4,
+        "multi_step": 20,
+        "spatial": 2
+    }
+}

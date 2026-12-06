@@ -1,0 +1,6 @@
+category,total_questions,correct_answers,accuracy_percent
+attribute,4,2,50.0
+comparison,4,1,25.0
+counting,4,4,100.0
+multi_step,4,0,0.0
+spatial,4,3,75.0

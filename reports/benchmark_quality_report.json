@@ -1,0 +1,10 @@
+{
+    "total_evaluation_attempts": 20,
+    "successful_predictions": 20,
+    "api_failures": 0,
+    "semantic_correct_predictions": 10,
+    "semantic_failures": 10,
+    "human_reviewed_failures": 0,
+    "pending_reviews": 10,
+    "semantic_accuracy_percent": 50.0
+}

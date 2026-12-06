@@ -1,0 +1,6 @@
+category,mean,count,accuracy_percent
+attribute,0.6,20,60.0
+comparison,0.3,20,30.0
+counting,0.8,20,80.0
+multi_step,0.0,20,0.0
+spatial,0.9,20,90.0

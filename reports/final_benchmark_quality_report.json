@@ -1,0 +1,11 @@
+{
+    "dataset_version": "1.0",
+    "model_name": "gemini-3.5-flash-lite",
+    "total_dataset_questions": 21894,
+    "evaluation_questions": 100,
+    "model_accuracy_percent": 52.0,
+    "human_review_total": 48,
+    "human_review_completed": 0,
+    "human_review_pending": 48,
+    "benchmark_quality_status": "pending_human_review"
+}

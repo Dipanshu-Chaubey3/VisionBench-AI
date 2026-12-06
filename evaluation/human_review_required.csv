@@ -1,0 +1,201 @@
+scene_id,category,question,ground_truth,predicted_answer,normalized_expected,normalized_prediction,correct,model_name,error,review_status,failure_cause,review_notes
+warehouse_0200,counting,How many green boxes are present?,4,3,4,3,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0376,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 1,Top shelf,shelf_1,top shelf,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0472,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",shelf 2,"To determine which shelf has more boxes, let's count the boxes on each shelf from top to bottom (assuming Shelf 1 is at the top, Shelf 2 in the middle, and Shelf 3 at the bottom):
+
+- **Shelf 1 (top):** Contains 4 boxes (numbered 3, 1, 5, 6).
+- **Shelf 2 (middle):** Contains 4 boxes (numbered 9, 7, 2, 8).
+- **Shelf 3 (bottom):** Contains 2 boxes (numbered 10, 4).
+
+Comparing Shelf 2 and Shelf 3:
+- Shelf 2 has 4 boxes.
+- Shelf 3 has 2 boxes.
+
+Shelf 2 has more boxes.
+
+Final answer: Shelf 2",shelf_2,shelf_1,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0215,attribute,"What color is the box on shelf 1, slot 1?",yellow,CANNOT_DETERMINE,yellow,cannotdetermine,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0164,attribute,"What color is the box on shelf 3, slot 3?",blue,orange,blue,orange,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0255,attribute,"What color is the box on shelf 1, slot 4?",yellow,red,yellow,red,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0116,comparison,"Which shelf has more boxes, shelf 1 or shelf 3?",shelf 3,"To determine which shelf has more boxes, let's count the boxes on each shelf:
+
+* **Shelf 1 (top shelf):** Contains 4 boxes (numbered 2, 10, 5, and 7).
+* **Shelf 3 (bottom shelf):** Contains 5 boxes (numbered 3, 11, 8, 4, and 6).
+
+Shelf 3 has more boxes (5 vs 4).
+
+Shelf 3",shelf_3,shelf_1,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0433,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,"Top shelf: 2 boxes (boxes 3 and 1)
+Middle shelf: 3 boxes (boxes 4, 6, and 5)
+Bottom shelf: 4 boxes (boxes 7, 9, 8, and 2)
+
+Bottom shelf",shelf_3,"top shelf: 2 boxes (boxes 3 and 1)
+middle shelf: 3 boxes (boxes 4, 6, and 5)
+bottom shelf: 4 boxes (boxes 7, 9, 8, and 2)
+
+bottom shelf",False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0208,comparison,"Which shelf has more boxes, shelf 1 or shelf 2?",shelf 2,CANNOT_DETERMINE,shelf_2,cannot_determine,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0413,attribute,"What color is the box on shelf 3, slot 3?",green,yellow,green,yellow,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0405,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,"Top shelf: 3 boxes (7, 5, 4)
+Middle shelf: 2 boxes (1, 2)
+Bottom shelf: 4 boxes (8, 3, 9, 6)
+
+Bottom shelf",shelf_3,"top shelf: 3 boxes (7, 5, 4)
+middle shelf: 2 boxes (1, 2)
+bottom shelf: 4 boxes (8, 3, 9, 6)
+
+bottom shelf",False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0123,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 1,Top shelf (3 boxes),shelf_1,top shelf (3 boxes),False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0456,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",shelf 3,"To determine which shelf has more boxes, let's count the boxes on each shelf from top to bottom (labeling the shelves 1, 2, and 3, respectively):
+
+* **Shelf 1 (top):** contains 2 boxes (labeled 3 and 7).
+* **Shelf 2 (middle):** contains 2 boxes (labeled 5 and 2).
+* **Shelf 3 (bottom):** contains 4 boxes (labeled 8, 1, 6, and 4).
+
+Comparing shelf 2 and shelf 3:
+* Shelf 2 has 2 boxes.
+* Shelf 3 has 4 boxes.
+
+Shelf 3 has more boxes.
+
+Shelf 3",shelf_3,shelf_1,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0194,spatial,Is box box_2 to the left of box box_5?,True,CANNOT_DETERMINE,true,cannotdetermine,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0149,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,Bottom shelf,shelf_3,bottom shelf,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0259,counting,How many boxes are on shelf 3?,2,CANNOT_DETERMINE,2,cannot_determine,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0449,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 1,Top shelf (3 boxes),shelf_1,top shelf (3 boxes),False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0264,attribute,"What color is the box on shelf 2, slot 5?",orange,"To determine the color of the box on shelf 2, slot 5:
+
+1. **Identify the shelves:** Shelves are counted from top to bottom (Shelf 1 is the top, Shelf 2 is the middle, Shelf 3 is the bottom).
+2. **Identify the slots:** Slots are counted from left to right on each shelf (Slots 1 to 5).
+3. **Locate Shelf 2, Slot 5:** Looking at the middle row (Shelf 2) and moving to the rightmost column (Slot 5), there is an orange box labeled with the number 1. 
+
+Wait, let's verify the numbering of shelves and slots:
+- Top shelf (Shelf 1): slot 4 has box 3 (green).
+- Middle shelf (Shelf 2): slot 2 has box 5 (blue), slot 5 has box 1 (orange).
+- Bottom shelf (Shelf 3): slot 1 has box 4 (orange), slot 2 has box 2 (yellow).
+
+Therefore, on shelf 2, slot 5, the box is orange.
+
+Final answer:
+orange",orange,to determine the color of the box on shelf 2 slot 5 1 identify the shelves shelves are counted from top to bottom shelf 1 is the top shelf 2 is the middle shelf 3 is the bottom 2 identify the slots slots are counted from left to right on each shelf slots 1 to 5 3 locate shelf 2 slot 5 looking at the middle row shelf 2 and moving to the rightmost column slot 5 there is an orange box labeled with the number 1 wait lets verify the numbering of shelves and slots top shelf shelf 1 slot 4 has box 3 green middle shelf shelf 2 slot 2 has box 5 blue slot 5 has box 1 orange bottom shelf shelf 3 slot 1 has box 4 orange slot 2 has box 2 yellow therefore on shelf 2 slot 5 the box is orange final answer orange,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0227,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",equal,"To determine which shelf has more boxes, let's count the boxes on each shelf from top to bottom (considering shelf 1 as top, shelf 2 as middle, and shelf 3 as bottom):
+
+- Shelf 1 (top): contains 4 boxes (numbered 4, 3, 7, 2)
+- Shelf 2 (middle): contains 2 boxes (numbered 1, 8)
+- Shelf 3 (bottom): contains 2 boxes (numbered 5, 6)
+
+Comparing shelf 2 and shelf 3, both shelves contain 2 boxes each.
+
+CANNOT_DETERMINE",equal,shelf_1,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0466,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 1,Top shelf (5 boxes),shelf_1,top shelf (5 boxes),False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0382,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,Bottom shelf,shelf_3,bottom shelf,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0330,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",shelf 3,"To determine which shelf has more boxes, let's count the boxes on each shelf from top to bottom (assuming shelf 1 is top, shelf 2 is middle, and shelf 3 is bottom):
+
+- Shelf 1 (top): contains 3 boxes (labeled 1, 7, 4)
+- Shelf 2 (middle): contains 3 boxes (labeled 5, 8, 10)
+- Shelf 3 (bottom): contains 5 boxes (labeled 3, 2, 9, 6, 11)
+
+Comparing shelf 2 and shelf 3:
+- Shelf 2 has 3 boxes.
+- Shelf 3 has 5 boxes.
+
+Shelf 3 has more boxes.
+
+Shelf 3",shelf_3,shelf_1,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0345,attribute,"What color is the box on shelf 1, slot 1?",red,Yellow,red,yellow,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0270,counting,How many boxes are on shelf 1?,3,2,3,2,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0194,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",shelf 3,"To determine which shelf has more boxes, let's count the boxes on each shelf from top to bottom (assuming shelf 1 is the top shelf, shelf 2 is the middle shelf, and shelf 3 is the bottom shelf):
+
+- **Shelf 1 (top):** contains 3 boxes (labeled 10, 3, and 1).
+- **Shelf 2 (middle):** contains 3 boxes (labeled 4, 8, and 5).
+- **Shelf 3 (bottom):** contains 4 boxes (labeled 2, 6, 7, and 9).
+
+Comparing shelf 2 (3 boxes) and shelf 3 (4 boxes), shelf 3 has more boxes.
+
+Final answer: Shelf 3",shelf_3,shelf_1,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0301,spatial,Is box box_6 below box box_8?,True,"To determine if box 6 is below box 8, let's look at their positions in the image:
+
+- Box 8 is located in the top row (third column from the left).
+- Box 6 is located in the middle row (fourth column from the left).
+
+Since box 6 is in a lower row than box 8, box 6 is below box 8.
+
+Final answer: yes",true,to determine if box 6 is below box 8 lets look at their positions in the image box 8 is located in the top row third column from the left box 6 is located in the middle row fourth column from the left since box 6 is in a lower row than box 8 box 6 is below box 8 final answer yes,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0346,comparison,"Which shelf has more boxes, shelf 1 or shelf 3?",equal,CANNOT_DETERMINE,equal,cannot_determine,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0223,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,Bottom shelf,shelf_3,bottom shelf,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0359,comparison,"Which shelf has more boxes, shelf 1 or shelf 3?",equal,Shelf 2,equal,shelf_2,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0149,attribute,"What color is the box on shelf 3, slot 5?",yellow,CANNOT_DETERMINE,yellow,cannotdetermine,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0246,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 2,Middle shelf,shelf_2,middle shelf,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0283,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 1,Top shelf (5 boxes),shelf_1,top shelf (5 boxes),False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0136,comparison,"Which shelf has more boxes, shelf 1 or shelf 3?",shelf 3,"To determine which shelf has more boxes, let's count the boxes on each shelf (counting from top to bottom as shelf 1, shelf 2, and shelf 3):
+
+- **Shelf 1** (top row): contains 2 boxes (labeled 3 and 1).
+- **Shelf 2** (middle row): contains 4 boxes (labeled 10, 6, 2, and 4).
+- **Shelf 3** (bottom row): contains 4 boxes (labeled 7, 8, 5, and 9).
+
+Comparing shelf 1 (2 boxes) and shelf 3 (4 boxes):
+
+Shelf 3",shelf_3,shelf_1,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0358,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 1,"Top shelf: 4 boxes
+Middle shelf: 2 boxes
+Bottom shelf: 2 boxes
+
+Top shelf",shelf_1,"top shelf: 4 boxes
+middle shelf: 2 boxes
+bottom shelf: 2 boxes
+
+top shelf",False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0115,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,"Top shelf: 2 boxes
+Middle shelf: 2 boxes
+Bottom shelf: 3 boxes
+
+Bottom shelf",shelf_3,"top shelf: 2 boxes
+middle shelf: 2 boxes
+bottom shelf: 3 boxes
+
+bottom shelf",False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0111,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,"Top shelf: 2 boxes (7, 3)
+Middle shelf: 2 boxes (5, 1)
+Bottom shelf: 3 boxes (4, 6, 2)
+
+Bottom shelf",shelf_3,"top shelf: 2 boxes (7, 3)
+middle shelf: 2 boxes (5, 1)
+bottom shelf: 3 boxes (4, 6, 2)
+
+bottom shelf",False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0138,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 2,Middle shelf,shelf_2,middle shelf,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0133,counting,How many boxes are on shelf 1?,1,2,1,2,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0206,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 2,Middle shelf,shelf_2,middle shelf,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0473,comparison,"Which shelf has more boxes, shelf 1 or shelf 2?",equal,Shelf 1,equal,shelf_1,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0416,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 1,"Top shelf: 5 boxes
+Middle shelf: 3 boxes
+Bottom shelf: 4 boxes
+
+Top shelf",shelf_1,"top shelf: 5 boxes
+middle shelf: 3 boxes
+bottom shelf: 4 boxes
+
+top shelf",False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0214,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",shelf 2,CANNOT_DETERMINE,shelf_2,cannot_determine,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0292,comparison,"Which shelf has more boxes, shelf 1 or shelf 2?",equal,CANNOT_DETERMINE,equal,cannot_determine,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0223,attribute,"What color is the box on shelf 2, slot 4?",red,CANNOT_DETERMINE,red,cannotdetermine,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0311,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,"Top shelf: 4 boxes (5, 8, 3, 1)
+Middle shelf: 2 boxes (4, 9)
+Bottom shelf: 5 boxes (10, 6, 2, 11, 7)
+
+Bottom shelf",shelf_3,"top shelf: 4 boxes (5, 8, 3, 1)
+middle shelf: 2 boxes (4, 9)
+bottom shelf: 5 boxes (10, 6, 2, 11, 7)
+
+bottom shelf",False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0185,comparison,"Which shelf has more boxes, shelf 1 or shelf 3?",equal,CANNOT_DETERMINE,equal,cannot_determine,False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0447,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,Bottom shelf (4 boxes),shelf_3,bottom shelf (4 boxes),False,gemini-3.5-flash-lite,,pending,not_reviewed,
+warehouse_0440,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 2,"Top shelf: 2 boxes (boxes 3 and 1)
+Middle shelf: 5 boxes (boxes 7, 5, 9, 8, and 2)
+Bottom shelf: 2 boxes (boxes 6 and 4)
+
+Middle shelf",shelf_2,"top shelf: 2 boxes (boxes 3 and 1)
+middle shelf: 5 boxes (boxes 7, 5, 9, 8, and 2)
+bottom shelf: 2 boxes (boxes 6 and 4)
+
+middle shelf",False,gemini-3.5-flash-lite,,pending,not_reviewed,

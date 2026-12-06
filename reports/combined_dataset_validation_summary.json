@@ -1,0 +1,13 @@
+{
+    "total_records": 30864,
+    "valid_records": 21894,
+    "invalid_records": 8970,
+    "validation_pass_rate": 70.94,
+    "category_distribution": {
+        "spatial": 14020,
+        "attribute": 3428,
+        "counting": 3028,
+        "comparison": 1162,
+        "multi_step": 256
+    }
+}

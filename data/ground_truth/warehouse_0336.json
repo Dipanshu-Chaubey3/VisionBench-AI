@@ -1,0 +1,114 @@
+{
+    "scene_id": "warehouse_0336",
+    "seed": 10236,
+    "image_width": 1000,
+    "image_height": 700,
+    "total_objects": 5,
+    "objects": [
+        {
+            "object_id": "box_1",
+            "color": "orange",
+            "shelf": 1,
+            "slot": 1,
+            "position": {
+                "x": 136.0,
+                "y": 183.5
+            },
+            "dimensions": {
+                "width": 92,
+                "height": 63
+            },
+            "bbox": {
+                "x_min": 90,
+                "y_min": 140,
+                "x_max": 194,
+                "y_max": 215
+            },
+            "visible": true
+        },
+        {
+            "object_id": "box_2",
+            "color": "purple",
+            "shelf": 3,
+            "slot": 4,
+            "position": {
+                "x": 531.5,
+                "y": 475.5
+            },
+            "dimensions": {
+                "width": 91,
+                "height": 59
+            },
+            "bbox": {
+                "x_min": 486,
+                "y_min": 434,
+                "x_max": 589,
+                "y_max": 505
+            },
+            "visible": true
+        },
+        {
+            "object_id": "box_3",
+            "color": "blue",
+            "shelf": 3,
+            "slot": 5,
+            "position": {
+                "x": 663.5,
+                "y": 471.5
+            },
+            "dimensions": {
+                "width": 77,
+                "height": 67
+            },
+            "bbox": {
+                "x_min": 625,
+                "y_min": 426,
+                "x_max": 714,
+                "y_max": 505
+            },
+            "visible": true
+        },
+        {
+            "object_id": "box_4",
+            "color": "purple",
+            "shelf": 2,
+            "slot": 1,
+            "position": {
+                "x": 135.5,
+                "y": 318.0
+            },
+            "dimensions": {
+                "width": 97,
+                "height": 84
+            },
+            "bbox": {
+                "x_min": 87,
+                "y_min": 264,
+                "x_max": 196,
+                "y_max": 360
+            },
+            "visible": true
+        },
+        {
+            "object_id": "box_5",
+            "color": "yellow",
+            "shelf": 2,
+            "slot": 2,
+            "position": {
+                "x": 267.5,
+                "y": 322.0
+            },
+            "dimensions": {
+                "width": 79,
+                "height": 76
+            },
+            "bbox": {
+                "x_min": 228,
+                "y_min": 272,
+                "x_max": 319,
+                "y_max": 360
+            },
+            "visible": true
+        }
+    ]
+}

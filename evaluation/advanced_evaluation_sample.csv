@@ -1,0 +1,101 @@
+scene_id,category,question,ground_truth,difficulty,metadata,image_path
+warehouse_0146,spatial,Is box box_1 to the right of box box_10?,True,medium,"{'target_object_ids': ['box_1', 'box_10'], 'relation': 'right'}",/content/visionbench-ai-v2/data/images/warehouse_0146.png
+warehouse_0200,counting,How many green boxes are present?,4,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0200.png
+warehouse_0376,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 1,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0376.png
+warehouse_0153,counting,How many purple boxes are present?,1,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0153.png
+warehouse_0127,counting,How many boxes are on shelf 2?,2,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0127.png
+warehouse_0381,comparison,"Which shelf has more boxes, shelf 1 or shelf 2?",shelf 1,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0381.png
+warehouse_0472,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",shelf 2,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0472.png
+warehouse_0211,spatial,Is box box_5 below box box_8?,True,medium,"{'target_object_ids': ['box_5', 'box_8'], 'relation': 'below'}",/content/visionbench-ai-v2/data/images/warehouse_0211.png
+warehouse_0215,attribute,"What color is the box on shelf 1, slot 1?",yellow,medium,{'target_object_id': 'box_5'},/content/visionbench-ai-v2/data/images/warehouse_0215.png
+warehouse_0164,attribute,"What color is the box on shelf 3, slot 3?",blue,medium,{'target_object_id': 'box_5'},/content/visionbench-ai-v2/data/images/warehouse_0164.png
+warehouse_0255,attribute,"What color is the box on shelf 1, slot 4?",yellow,medium,{'target_object_id': 'box_3'},/content/visionbench-ai-v2/data/images/warehouse_0255.png
+warehouse_0116,comparison,"Which shelf has more boxes, shelf 1 or shelf 3?",shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0116.png
+warehouse_0433,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0433.png
+warehouse_0208,comparison,"Which shelf has more boxes, shelf 1 or shelf 2?",shelf 2,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0208.png
+warehouse_0299,spatial,Is box box_6 to the right of box box_8?,True,medium,"{'target_object_ids': ['box_6', 'box_8'], 'relation': 'right'}",/content/visionbench-ai-v2/data/images/warehouse_0299.png
+warehouse_0413,attribute,"What color is the box on shelf 3, slot 3?",green,medium,{'target_object_id': 'box_2'},/content/visionbench-ai-v2/data/images/warehouse_0413.png
+warehouse_0405,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0405.png
+warehouse_0123,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 1,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0123.png
+warehouse_0453,attribute,"What color is the box on shelf 1, slot 3?",blue,medium,{'target_object_id': 'box_10'},/content/visionbench-ai-v2/data/images/warehouse_0453.png
+warehouse_0456,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0456.png
+warehouse_0488,counting,How many purple boxes are present?,1,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0488.png
+warehouse_0194,spatial,Is box box_2 to the left of box box_5?,True,medium,"{'target_object_ids': ['box_2', 'box_5'], 'relation': 'left'}",/content/visionbench-ai-v2/data/images/warehouse_0194.png
+warehouse_0345,comparison,"Which shelf has more boxes, shelf 1 or shelf 3?",shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0345.png
+warehouse_0410,counting,How many boxes are on shelf 2?,5,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0410.png
+warehouse_0149,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0149.png
+warehouse_0156,attribute,"What color is the box on shelf 3, slot 1?",green,medium,{'target_object_id': 'box_3'},/content/visionbench-ai-v2/data/images/warehouse_0156.png
+warehouse_0259,counting,How many boxes are on shelf 3?,2,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0259.png
+warehouse_0498,spatial,Is box box_3 to the left of box box_7?,True,medium,"{'target_object_ids': ['box_3', 'box_7'], 'relation': 'left'}",/content/visionbench-ai-v2/data/images/warehouse_0498.png
+warehouse_0214,attribute,"What color is the box on shelf 2, slot 4?",orange,medium,{'target_object_id': 'box_1'},/content/visionbench-ai-v2/data/images/warehouse_0214.png
+warehouse_0449,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 1,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0449.png
+warehouse_0264,attribute,"What color is the box on shelf 2, slot 5?",orange,medium,{'target_object_id': 'box_1'},/content/visionbench-ai-v2/data/images/warehouse_0264.png
+warehouse_0134,counting,How many boxes are on shelf 2?,4,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0134.png
+warehouse_0347,spatial,Is box box_3 to the right of box box_4?,True,medium,"{'target_object_ids': ['box_3', 'box_4'], 'relation': 'right'}",/content/visionbench-ai-v2/data/images/warehouse_0347.png
+warehouse_0227,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",equal,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0227.png
+warehouse_0342,spatial,Is box box_2 to the left of box box_9?,True,medium,"{'target_object_ids': ['box_2', 'box_9'], 'relation': 'left'}",/content/visionbench-ai-v2/data/images/warehouse_0342.png
+warehouse_0365,attribute,"What color is the box on shelf 3, slot 3?",green,medium,{'target_object_id': 'box_2'},/content/visionbench-ai-v2/data/images/warehouse_0365.png
+warehouse_0466,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 1,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0466.png
+warehouse_0382,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0382.png
+warehouse_0330,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0330.png
+warehouse_0345,attribute,"What color is the box on shelf 1, slot 1?",red,medium,{'target_object_id': 'box_2'},/content/visionbench-ai-v2/data/images/warehouse_0345.png
+warehouse_0270,counting,How many boxes are on shelf 1?,3,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0270.png
+warehouse_0194,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0194.png
+warehouse_0131,attribute,"What color is the box on shelf 2, slot 3?",orange,medium,{'target_object_id': 'box_6'},/content/visionbench-ai-v2/data/images/warehouse_0131.png
+warehouse_0417,spatial,Is box box_5 to the left of box box_6?,True,medium,"{'target_object_ids': ['box_5', 'box_6'], 'relation': 'left'}",/content/visionbench-ai-v2/data/images/warehouse_0417.png
+warehouse_0160,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0160.png
+warehouse_0483,attribute,"What color is the box on shelf 2, slot 2?",red,medium,{'target_object_id': 'box_5'},/content/visionbench-ai-v2/data/images/warehouse_0483.png
+warehouse_0301,spatial,Is box box_6 below box box_8?,True,medium,"{'target_object_ids': ['box_6', 'box_8'], 'relation': 'below'}",/content/visionbench-ai-v2/data/images/warehouse_0301.png
+warehouse_0346,comparison,"Which shelf has more boxes, shelf 1 or shelf 3?",equal,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0346.png
+warehouse_0223,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0223.png
+warehouse_0292,attribute,"What color is the box on shelf 2, slot 3?",orange,medium,{'target_object_id': 'box_3'},/content/visionbench-ai-v2/data/images/warehouse_0292.png
+warehouse_0359,comparison,"Which shelf has more boxes, shelf 1 or shelf 3?",equal,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0359.png
+warehouse_0365,attribute,"What color is the box on shelf 1, slot 5?",orange,medium,{'target_object_id': 'box_6'},/content/visionbench-ai-v2/data/images/warehouse_0365.png
+warehouse_0124,attribute,"What color is the box on shelf 2, slot 3?",orange,medium,{'target_object_id': 'box_7'},/content/visionbench-ai-v2/data/images/warehouse_0124.png
+warehouse_0416,comparison,"Which shelf has more boxes, shelf 1 or shelf 2?",shelf 1,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0416.png
+warehouse_0149,attribute,"What color is the box on shelf 3, slot 5?",yellow,medium,{'target_object_id': 'box_3'},/content/visionbench-ai-v2/data/images/warehouse_0149.png
+warehouse_0246,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 2,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0246.png
+warehouse_0312,attribute,"What color is the box on shelf 2, slot 2?",purple,medium,{'target_object_id': 'box_1'},/content/visionbench-ai-v2/data/images/warehouse_0312.png
+warehouse_0283,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 1,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0283.png
+warehouse_0136,comparison,"Which shelf has more boxes, shelf 1 or shelf 3?",shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0136.png
+warehouse_0219,spatial,Is box box_8 below box box_12?,True,medium,"{'target_object_ids': ['box_8', 'box_12'], 'relation': 'below'}",/content/visionbench-ai-v2/data/images/warehouse_0219.png
+warehouse_0279,counting,How many boxes are on shelf 2?,2,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0279.png
+warehouse_0354,spatial,Is box box_8 below box box_10?,True,medium,"{'target_object_ids': ['box_8', 'box_10'], 'relation': 'below'}",/content/visionbench-ai-v2/data/images/warehouse_0354.png
+warehouse_0105,counting,How many orange boxes are present?,5,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0105.png
+warehouse_0122,counting,How many green boxes are present?,1,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0122.png
+warehouse_0478,counting,How many boxes are on shelf 3?,3,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0478.png
+warehouse_0358,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 1,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0358.png
+warehouse_0106,counting,How many green boxes are present?,1,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0106.png
+warehouse_0115,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0115.png
+warehouse_0111,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0111.png
+warehouse_0446,spatial,Is box box_4 to the left of box box_5?,True,medium,"{'target_object_ids': ['box_4', 'box_5'], 'relation': 'left'}",/content/visionbench-ai-v2/data/images/warehouse_0446.png
+warehouse_0138,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 2,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0138.png
+warehouse_0133,counting,How many boxes are on shelf 1?,1,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0133.png
+warehouse_0334,counting,How many red boxes are present?,1,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0334.png
+warehouse_0162,counting,How many purple boxes are present?,4,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0162.png
+warehouse_0495,spatial,Is box box_3 to the right of box box_5?,True,medium,"{'target_object_ids': ['box_3', 'box_5'], 'relation': 'right'}",/content/visionbench-ai-v2/data/images/warehouse_0495.png
+warehouse_0435,counting,How many boxes are on shelf 2?,1,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0435.png
+warehouse_0206,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 2,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0206.png
+warehouse_0473,comparison,"Which shelf has more boxes, shelf 1 or shelf 2?",equal,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0473.png
+warehouse_0491,spatial,Is box box_2 to the left of box box_5?,True,medium,"{'target_object_ids': ['box_2', 'box_5'], 'relation': 'left'}",/content/visionbench-ai-v2/data/images/warehouse_0491.png
+warehouse_0315,counting,How many yellow boxes are present?,1,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0315.png
+warehouse_0416,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 1,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0416.png
+warehouse_0236,spatial,Is box box_3 to the left of box box_6?,True,medium,"{'target_object_ids': ['box_3', 'box_6'], 'relation': 'left'}",/content/visionbench-ai-v2/data/images/warehouse_0236.png
+warehouse_0214,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",shelf 2,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0214.png
+warehouse_0292,comparison,"Which shelf has more boxes, shelf 1 or shelf 2?",equal,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0292.png
+warehouse_0223,attribute,"What color is the box on shelf 2, slot 4?",red,medium,{'target_object_id': 'box_3'},/content/visionbench-ai-v2/data/images/warehouse_0223.png
+warehouse_0138,counting,How many green boxes are present?,1,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0138.png
+warehouse_0133,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",shelf 2,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0133.png
+warehouse_0162,attribute,"What color is the box on shelf 2, slot 5?",purple,medium,{'target_object_id': 'box_10'},/content/visionbench-ai-v2/data/images/warehouse_0162.png
+warehouse_0301,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0301.png
+warehouse_0399,spatial,Is box box_5 to the left of box box_7?,True,medium,"{'target_object_ids': ['box_5', 'box_7'], 'relation': 'left'}",/content/visionbench-ai-v2/data/images/warehouse_0399.png
+warehouse_0377,spatial,Is box box_4 below box box_5?,True,medium,"{'target_object_ids': ['box_4', 'box_5'], 'relation': 'below'}",/content/visionbench-ai-v2/data/images/warehouse_0377.png
+warehouse_0311,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0311.png
+warehouse_0338,spatial,Is box box_1 to the right of box box_5?,True,medium,"{'target_object_ids': ['box_1', 'box_5'], 'relation': 'right'}",/content/visionbench-ai-v2/data/images/warehouse_0338.png
+warehouse_0426,spatial,Is box box_3 below box box_10?,True,medium,"{'target_object_ids': ['box_3', 'box_10'], 'relation': 'below'}",/content/visionbench-ai-v2/data/images/warehouse_0426.png
+warehouse_0185,comparison,"Which shelf has more boxes, shelf 1 or shelf 3?",equal,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0185.png
+warehouse_0447,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 3,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0447.png
+warehouse_0440,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,shelf 2,medium,{},/content/visionbench-ai-v2/data/images/warehouse_0440.png
+warehouse_0387,attribute,"What color is the box on shelf 1, slot 4?",red,medium,{'target_object_id': 'box_6'},/content/visionbench-ai-v2/data/images/warehouse_0387.png
+warehouse_0484,spatial,Is box box_5 to the right of box box_7?,True,medium,"{'target_object_ids': ['box_5', 'box_7'], 'relation': 'right'}",/content/visionbench-ai-v2/data/images/warehouse_0484.png
+warehouse_0298,counting,How many purple boxes are present?,2,easy,{},/content/visionbench-ai-v2/data/images/warehouse_0298.png

@@ -1,0 +1,14 @@
+{
+    "total_questions": 21894,
+    "total_scenes": 400,
+    "category_distribution": {
+        "spatial": 14020,
+        "attribute": 3428,
+        "counting": 3028,
+        "comparison": 1162,
+        "multi_step": 256
+    },
+    "category_imbalance_ratio": 54.77,
+    "validation_pass_rate": 70.94,
+    "dataset_version": "1.0"
+}

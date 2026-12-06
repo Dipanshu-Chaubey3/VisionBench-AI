@@ -1,0 +1,47 @@
+scene_id,category,question,ground_truth,prediction,failure_type,notes
+warehouse_0019,spatial,Is box box_7 above box box_11?,True,Yes,not_reviewed,
+warehouse_0057,spatial,Is box box_2 to the left of box box_3?,True,Yes,not_reviewed,
+warehouse_0010,spatial,Is box box_2 above box box_5?,False,"Based on the image, box 2 is located in the bottom row (row 3), while box 5 is located in the middle row (row 2). Therefore, box 2 is below box 5, not above it.
+
+No",not_reviewed,
+warehouse_0055,spatial,Is box box_1 above box box_6?,True,Yes,not_reviewed,
+warehouse_0065,comparison,What is the difference in the number of boxes between shelf 1 and shelf 2?,2,"To find the difference in the number of boxes between shelf 1 and shelf 2:
+
+* **Shelf 1 (Top shelf):** Contains 1 box (box 8).
+* **Shelf 2 (Middle shelf):** Contains 3 boxes (boxes 6, 7, and 1).
+
+Difference = 3 - 1 = 2
+
+2",not_reviewed,
+warehouse_0072,comparison,"Which shelf has more boxes, shelf 1 or shelf 3?",1,Shelf 1,not_reviewed,
+warehouse_0016,comparison,"Which shelf has more boxes, shelf 1 or shelf 3?",3,"To answer the question, let's count the boxes on each shelf:
+
+- **Shelf 1** (top shelf): contains 2 boxes (boxes numbered 5 and 1).
+- **Shelf 3** (bottom shelf): contains 3 boxes (boxes numbered 3, 2, 6, and 4 — wait, let's recount bottom shelf: boxes 3, 2, 6, and 4 equals 4 boxes).
+
+Shelf 3 has more boxes.
+
+Shelf 3",not_reviewed,
+warehouse_0080,comparison,"Which shelf has more boxes, shelf 2 or shelf 3?",2,"To determine which shelf has more boxes, let's count the boxes on each shelf (counting from top to bottom as shelf 1, shelf 2, and shelf 3):
+
+- **Shelf 1 (top):** contains 4 boxes (numbered 4, 8, 6, and 3).
+- **Shelf 2 (middle):** contains 3 boxes (numbered 5, 7, and 1).
+- **Shelf 3 (bottom):** contains 1 box (numbered 2).
+
+Comparing shelf 2 and shelf 3:
+- Shelf 2 has 3 boxes.
+- Shelf 3 has 1 box.
+
+Shelf 2 has more boxes.
+
+Shelf 2",not_reviewed,
+warehouse_0025,attribute,What is the color of the box on shelf 2 in slot 3?,blue,CANNOT_DETERMINE,not_reviewed,
+warehouse_0009,attribute,What is the color of the box on shelf 1 in slot 3?,purple,orange,not_reviewed,
+warehouse_0077,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,3,Bottom shelf (4 boxes),not_reviewed,
+warehouse_0092,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,3,Bottom shelf (5 boxes),not_reviewed,
+warehouse_0000,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,1,"Top shelf: 4 boxes (numbered 1, 6, 4, 3)
+Middle shelf: 0 boxes
+Bottom shelf: 2 boxes (numbered 2, 5)
+
+Top shelf",not_reviewed,
+warehouse_0063,multi_step,Count the boxes on each shelf. Which shelf contains the most boxes?,1,Top shelf (4 boxes),not_reviewed,

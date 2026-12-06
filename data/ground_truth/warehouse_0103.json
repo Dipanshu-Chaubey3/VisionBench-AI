@@ -1,0 +1,177 @@
+{
+    "scene_id": "warehouse_0103",
+    "seed": 10003,
+    "image_width": 1000,
+    "image_height": 700,
+    "total_objects": 8,
+    "objects": [
+        {
+            "object_id": "box_1",
+            "color": "yellow",
+            "shelf": 1,
+            "slot": 1,
+            "position": {
+                "x": 136.0,
+                "y": 181.5
+            },
+            "dimensions": {
+                "width": 74,
+                "height": 67
+            },
+            "bbox": {
+                "x_min": 99,
+                "y_min": 136,
+                "x_max": 185,
+                "y_max": 215
+            },
+            "visible": true
+        },
+        {
+            "object_id": "box_2",
+            "color": "orange",
+            "shelf": 2,
+            "slot": 2,
+            "position": {
+                "x": 267.5,
+                "y": 332.5
+            },
+            "dimensions": {
+                "width": 71,
+                "height": 55
+            },
+            "bbox": {
+                "x_min": 232,
+                "y_min": 293,
+                "x_max": 315,
+                "y_max": 360
+            },
+            "visible": true
+        },
+        {
+            "object_id": "box_3",
+            "color": "purple",
+            "shelf": 1,
+            "slot": 3,
+            "position": {
+                "x": 400.0,
+                "y": 183.0
+            },
+            "dimensions": {
+                "width": 66,
+                "height": 64
+            },
+            "bbox": {
+                "x_min": 367,
+                "y_min": 139,
+                "x_max": 445,
+                "y_max": 215
+            },
+            "visible": true
+        },
+        {
+            "object_id": "box_4",
+            "color": "green",
+            "shelf": 3,
+            "slot": 4,
+            "position": {
+                "x": 532.0,
+                "y": 473.0
+            },
+            "dimensions": {
+                "width": 72,
+                "height": 64
+            },
+            "bbox": {
+                "x_min": 496,
+                "y_min": 429,
+                "x_max": 580,
+                "y_max": 505
+            },
+            "visible": true
+        },
+        {
+            "object_id": "box_5",
+            "color": "purple",
+            "shelf": 3,
+            "slot": 2,
+            "position": {
+                "x": 267.5,
+                "y": 472.0
+            },
+            "dimensions": {
+                "width": 93,
+                "height": 66
+            },
+            "bbox": {
+                "x_min": 221,
+                "y_min": 427,
+                "x_max": 326,
+                "y_max": 505
+            },
+            "visible": true
+        },
+        {
+            "object_id": "box_6",
+            "color": "orange",
+            "shelf": 1,
+            "slot": 5,
+            "position": {
+                "x": 663.5,
+                "y": 173.0
+            },
+            "dimensions": {
+                "width": 85,
+                "height": 84
+            },
+            "bbox": {
+                "x_min": 621,
+                "y_min": 119,
+                "x_max": 718,
+                "y_max": 215
+            },
+            "visible": true
+        },
+        {
+            "object_id": "box_7",
+            "color": "red",
+            "shelf": 2,
+            "slot": 3,
+            "position": {
+                "x": 400.0,
+                "y": 330.5
+            },
+            "dimensions": {
+                "width": 76,
+                "height": 59
+            },
+            "bbox": {
+                "x_min": 362,
+                "y_min": 289,
+                "x_max": 450,
+                "y_max": 360
+            },
+            "visible": true
+        },
+        {
+            "object_id": "box_8",
+            "color": "red",
+            "shelf": 2,
+            "slot": 5,
+            "position": {
+                "x": 663.5,
+                "y": 331.5
+            },
+            "dimensions": {
+                "width": 71,
+                "height": 57
+            },
+            "bbox": {
+                "x_min": 628,
+                "y_min": 291,
+                "x_max": 711,
+                "y_max": 360
+            },
+            "visible": true
+        }
+    ]
+}
